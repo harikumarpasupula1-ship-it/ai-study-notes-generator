@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Study Notes Generator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="hero">
+    <h1>📚 AI Study Notes Generator</h1>
+    <p>Turn any study material into notes, key points, MCQs and exam questions.</p>
+  </header>
+
+  <main class="container">
+
+    <!-- STEP 1 -->
+    <section class="card">
+      <h2><span class="step">1</span> Add your study material</h2>
+
+      <label for="topic">Topic</label>
+      <input type="text" id="topic" placeholder="e.g. Photosynthesis" />
+
+      <label for="material">Study material</label>
+      <textarea id="material" rows="9" placeholder="Paste your textbook or class notes here..."></textarea>
+
+      <div class="button-row">
+        <button id="generateBtn" class="btn primary">✨ Generate Notes</button>
+        <button id="quickBtn" class="btn secondary">⚡ Quick Notes (No AI)</button>      
+        <button id="sampleBtn" class="btn secondary">🎯 Load Sample Demo</button>
+        <button id="clearBtn" class="btn ghost">Clear</button>
+      </div>
+    </section>
+
+    <!-- STEP 2 -->
+    <section class="card" id="promptCard" hidden>
+      <h2><span class="step">2</span> Copy this prompt into Claude Chat</h2>
+      <p class="hint">Open <b>claude.ai</b>, start a new chat, paste this prompt and send it.</p>
+      <textarea id="promptOutput" rows="8" readonly></textarea>
+      <div class="button-row">
+        <button id="copyPromptBtn" class="btn primary">📋 Copy Prompt</button>
+      </div>
+    </section>
+
+    <!-- STEP 3 -->
+    <section class="card" id="responseCard" hidden>
+      <h2><span class="step">3</span> Paste Claude's answer here</h2>
+      <textarea id="aiResponse" rows="8" placeholder="Paste Claude's reply here..."></textarea>
+      <div class="button-row">
+        <button id="showNotesBtn" class="btn primary">📖 Show My Notes</button>
+      </div>
+    </section>
+
+    <!-- RESULT -->
+    <section class="card" id="resultCard" hidden>
+      <h2>📝 Your Study Notes</h2>
+      <div id="notesOutput" class="notes"></div>
+      <div class="button-row">
+        <button id="copyNotesBtn" class="btn primary">📋 Copy Notes</button>
+        <button id="downloadBtn" class="btn secondary">⬇️ Download Notes</button>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>Project 2 of 30 Days 30 AI Projects 🚀</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

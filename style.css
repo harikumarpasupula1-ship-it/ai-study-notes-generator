@@ -1,0 +1,103 @@
+/* Colors used across the site (blue, white, purple) */
+:root {
+  --blue: #2563eb;
+  --purple: #7c3aed;
+  --light: #f5f3ff;
+  --text: #1e1b4b;
+  --border: #ddd6fe;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: var(--light);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+/* Top banner */
+.hero {
+  background: linear-gradient(135deg, var(--blue), var(--purple));
+  color: white;
+  text-align: center;
+  padding: 50px 20px;
+}
+.hero h1 { font-size: 2.2rem; margin-bottom: 8px; }
+.hero p { opacity: 0.9; }
+
+.container {
+  max-width: 850px;
+  margin: -25px auto 40px;
+  padding: 0 16px;
+}
+
+/* White cards */
+.card {
+  background: white;
+  border-radius: 16px;
+  padding: 24px;
+  margin-bottom: 20px;
+  box-shadow: 0 8px 24px rgba(124, 58, 237, 0.12);
+}
+.card[hidden] { display: none; }
+
+.card h2 { font-size: 1.25rem; margin-bottom: 14px; }
+
+.step {
+  display: inline-block;
+  width: 30px; height: 30px;
+  line-height: 30px;
+  text-align: center;
+  background: var(--purple);
+  color: white;
+  border-radius: 50%;
+  margin-right: 8px;
+}
+
+label { display: block; font-weight: 600; margin: 12px 0 6px; }
+
+input, textarea {
+  width: 100%;
+  padding: 12px;
+  font-size: 1rem;
+  font-family: inherit;
+  border: 2px solid var(--border);
+  border-radius: 10px;
+  outline: none;
+}
+input:focus, textarea:focus { border-color: var(--purple); }
+textarea { resize: vertical; }
+
+.hint { color: #6b21a8; margin-bottom: 10px; }
+
+/* Buttons */
+.button-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+
+.btn {
+  padding: 11px 20px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.15s;
+}
+.btn:hover { transform: translateY(-2px); }
+.primary { background: linear-gradient(135deg, var(--blue), var(--purple)); color: white; }
+.secondary { background: #ede9fe; color: var(--purple); }
+.ghost { background: white; color: #555; border: 2px solid var(--border); }
+
+/* Notes display */
+.notes { background: #faf8ff; border-radius: 10px; padding: 18px; }
+.notes h2, .notes h3 { color: var(--purple); margin: 18px 0 8px; }
+.notes h4 { color: var(--blue); margin: 12px 0 6px; }
+.notes ul { margin-left: 22px; }
+.notes p { margin-bottom: 8px; }
+
+footer { text-align: center; padding: 20px; color: #6b21a8; }
+
+/* Phones */
+@media (max-width: 600px) {
+  .hero h1 { font-size: 1.6rem; }
+  .btn { width: 100%; }
+}
